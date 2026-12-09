@@ -14,7 +14,8 @@
 
     <style name="MenuButtonSlot" parent="WeightedPane">
         <item name="android:layout_weight">2</item>
-        <item name="android:layout_marginHorizontal">20dp</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
     </style>
 
     <style name="GameButton">
@@ -30,7 +31,6 @@
     <style name="TitleImage" parent="WeightedPane">
         <item name="android:src">@drawable/img_wakamole_text</item>
         <item name="android:scaleType">centerInside</item>
-        <item name="android:contentDescription">@string/app_name</item>
         <item name="android:minHeight">45dp</item>
     </style>
 
@@ -50,7 +50,6 @@
         <item name="android:padding">2dp</item>
         <item name="android:scaleType">centerInside</item>
         <item name="android:src">@drawable/img_without_mole</item>
-        <item name="android:contentDescription">@string/empty_hole</item>
     </style>
 
     <style name="ScreenHeading" parent="WeightedPane">
@@ -80,7 +79,6 @@
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">44dp</item>
         <item name="android:layout_weight">1</item>
-        <item name="android:contentDescription">@null</item>
         <item name="android:scaleType">fitCenter</item>
     </style>
 

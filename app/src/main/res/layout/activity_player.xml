@@ -8,18 +8,24 @@
     <LinearLayout style="@style/Screen"
         android:focusableInTouchMode="true">
 
-        <ImageView style="@style/TitleImage" />
+        <ImageView
+            style="@style/TitleImage"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/app_name" />
 
         <TextView
             android:id="@+id/tv_playerscore"
             style="@style/ScreenHeading"
+            android:layout_height="wrap_content"
             android:text="@string/initial_score" />
 
         <EditText
             android:id="@+id/et_playername"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="20dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
             android:layout_marginBottom="12dp"
             android:hint="@string/enter_name"
             android:imeOptions="actionDone"
@@ -36,7 +42,8 @@
             android:layout_weight="6"
             android:gravity="center_vertical"
             android:orientation="vertical"
-            android:paddingHorizontal="20dp">
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp">
 
             <TextView
                 android:layout_width="match_parent"
@@ -82,8 +89,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="2"
-            android:layout_marginHorizontal="20dp"
-            android:paddingVertical="20dp">
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="20dp">
             <Button
                 android:id="@+id/btn_submit"
                 style="@style/GameButton"
