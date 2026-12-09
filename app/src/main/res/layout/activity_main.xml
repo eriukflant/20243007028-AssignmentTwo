@@ -1,11 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/screen"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:text="@string/app_name" />
-</FrameLayout>
+    style="@style/Screen">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="8"
+        android:contentDescription="@string/app_name"
+        android:scaleType="centerInside"
+        android:src="@drawable/img_wackamole_banner" />
+
+    <FrameLayout style="@style/MenuButtonSlot">
+        <Button
+            android:id="@+id/btn_play"
+            style="@style/GameButton"
+            android:text="@string/play_game" />
+    </FrameLayout>
+
+    <FrameLayout style="@style/MenuButtonSlot">
+        <Button
+            android:id="@+id/btn_leaderboard"
+            style="@style/GameButton"
+            android:text="@string/leaderboard" />
+    </FrameLayout>
+</LinearLayout>
