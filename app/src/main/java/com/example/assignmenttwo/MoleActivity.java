@@ -14,7 +14,7 @@ public abstract class MoleActivity extends Activity {
             return;
         }
 
-        // Android 15 and later draw the system bars over the app.
+        // Draw the status bar background on Android 15+.
         LinearLayout frame = new LinearLayout(this);
         frame.setOrientation(LinearLayout.VERTICAL);
         frame.setBackgroundColor(getColor(android.R.color.black));
